@@ -105,12 +105,10 @@
       </div>
     </div>
 
-    <!-- LOGO -->
     <a href="index.html" class="logo">
       <img src="karbonfansubbanner.png" />
     </a>
 
-    <!-- ÜST ÇİZGİ -->
     <div class="line"></div>
 
     <!-- CONTENT -->
@@ -144,6 +142,7 @@
           </div>
         </a>
       </div>
+
       <div class="page-title">
         <h1>Bazı Türkçe Yamalarımız:</h1>
       </div>
@@ -197,6 +196,88 @@
           ></a>
           <h3>Ultrakill Türkçe Dublaj</h3>
           <p>Yayınlandı</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="page-title">
+      <h1>SSS:</h1>
+    </div>
+
+    <div class="faq-content">
+      <div class="faq-section">
+        <div class="faq-item">
+          <button class="faq-question">1- KarBon Fansub nedir?</button>
+          <div class="faq-answer">
+            KarBon Fansub bir çeviri topluluğudur. <br />
+            Web sitemiz, sizlere daha kolay ve güvenilir bir hizmet sunmak
+            amacıyla oluşturulmuştur. <br />
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            2- Yamalarınıza nasıl güvenebilirim?
+          </button>
+          <div class="faq-answer">
+            Şunu kesin olarak bilin ki "www.karbonfansub.com" üzerinden
+            indirdiğiniz yamalarda kesinlikle virüs bulunmaz. <br />
+            Discord sunucumuza katılarak yamalarımızı daha önce kullanmış
+            kişilerle konuşabilirsiniz. Ayrıca indirdiğiniz dosyaları VirusTotal
+            üzerinden tarayabilirsiniz. <br />
+            <b>Fansubumuz anonim değildir</b> herhangi bir sahtecilik veya
+            dolandırıcılık durumunda sunucu sahibinin sosyal medya hesaplarına
+            ve kimliğine ulaşabilirsiniz.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            3- Çevirilerinizde yapay zekâ kullanıyor musunuz?
+          </button>
+          <div class="faq-answer">
+            Hayır. Ekibimizde yapay zekâ, yalnızca web sitesi yapımında ve oyun
+            dosyalarının kilidini açma işlemlerinde kullanılır.
+            <br />
+            Çevirilerimizde yararlandığımız kaynaklar bir tek Tureng ve TDK'nin
+            resmî sözlüğüdür.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">4- Yamalarınız ücretli mi?</button>
+          <div class="faq-answer">
+            Hayır. Ücretli resmi olmayan yama satmak hem suçtur hem de orijinal
+            yapımcının emeğine bir hakarettir. <br />
+            Sitemizde "bağış" kısmı bulunsa bile bu bağışlar tamamen bize destek
+            olmak isteyen gönüllü arkadaşlarımız içindir yaptığımız bütün
+            içeriklere ücretsiz bir şekilde ulaşabilirsiniz.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">5- Ekibe nasıl katılabilirim?</button>
+          <div class="faq-answer">
+            <u style="color: #0066cc"
+              ><span style="color: royalblue">
+                <a href="bize-katilin.html">
+                  Bu yazıya tıklayarak başvuru formuna ulaşabilirsiniz!
+                </a>
+              </span></u
+            >
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            6- İngilizcem veya Türkçem iyi değil yine de katılabilir miyim?
+          </button>
+          <div class="faq-answer">
+            Ana olarak İngilizce projeler çevirdiğimiz için maalesef ama yine de
+            çevirmen ve redaktör formunda şansınızı deneyebilirsiniz.
+          </div>
         </div>
       </div>
     </div>
@@ -296,22 +377,8 @@
     </div>
 
     <script src="theme.js"></script>
-
-    <script>
-      const totalMembers = 410;
-
-      function updateDiscord() {
-        fetch("https://discord.com/api/guilds/1409237630620663892/widget.json")
-          .then((res) => res.json())
-          .then((data) => {
-            document.getElementById("online-count").textContent =
-              "Toplam: " + totalMembers + " | Online: " + data.presence_count;
-          });
-      }
-
-      updateDiscord();
-      setInterval(updateDiscord, 10000);
-    </script>
+    <script src="discord.js"></script>
     <script src="stats.js" defer></script>
+    <script src="faq.js" defer></script>
   </body>
 </html>

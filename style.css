@@ -1397,3 +1397,195 @@ html.shilller-mode .stats-divider {
     height: 80px;
   }
 }
+
+/* ANA SAYFA PROJE KARTLARI */
+.cards .card {
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(46, 107, 79, 0.2);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Hafif hover */
+.cards .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.09);
+}
+
+/* Görsel */
+.cards .card .box {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+/* Görsel büyümesin */
+.cards .card .box img {
+  transition: none;
+  transform: none;
+}
+
+.cards .card:hover .box img {
+  transform: none;
+}
+
+/* Başlık */
+.cards .card h3 {
+  margin: 10px 0 6px;
+  font-size: 20px;
+  color: #284063;
+}
+
+/* Yayında yazısı */
+.cards .card p {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  border-radius: 0;
+  color: inherit;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+/* Dark mode */
+html.dark .cards .card {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+html.dark .cards .card h3 {
+  color: #81a9e3;
+}
+
+/* Shilller mode */
+html.shilller-mode .cards .card {
+  background: rgba(15, 32, 68, 0.25);
+  border-color: rgba(103, 232, 249, 0.2);
+}
+
+html.shilller-mode .cards .card h3 {
+  color: #a5f3fc;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+  .cards .card {
+    padding: 8px;
+  }
+
+  .cards .card h3 {
+    font-size: 17px;
+  }
+
+  .cards .card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* SSS */
+.faq-content {
+  max-width: 900px;
+  width: 90%;
+  margin: 30px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  background: var(--card);
+  border: 1px solid rgba(46, 107, 79, 0.2);
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+.faq-section {
+  width: 100%;
+}
+
+.faq-item {
+  margin-bottom: 10px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.faq-item:last-child {
+  margin-bottom: 0;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 15px 20px;
+  border: none;
+  background: rgba(128, 128, 128, 0.1);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s ease;
+}
+
+.faq-question:hover {
+  background: rgba(128, 128, 128, 0.18);
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: 20px;
+}
+
+.faq-item.active .faq-question::after {
+  content: "−";
+}
+
+.faq-answer {
+  display: block;
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  line-height: 1.6;
+  background: rgba(128, 128, 128, 0.05);
+  opacity: 0;
+  transition:
+    max-height 0.3s ease,
+    padding 0.3s ease,
+    opacity 0.25s ease;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 1000px;
+  padding: 15px 20px;
+  opacity: 1;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+  .faq-content {
+    width: 92%;
+    padding: 12px;
+  }
+
+  .faq-question {
+    padding: 13px 15px;
+    font-size: 15px;
+  }
+
+  .faq-answer {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+}

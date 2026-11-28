@@ -9,6 +9,7 @@ html.halloween-mode body {
 html.halloween-mode .project-card,
 html.halloween-mode .team-card,
 html.halloween-mode .partner-card,
+html.halloween-mode .cards .card,
 html.halloween-mode .hero,
 html.halloween-mode .discord-presence-card,
 html.halloween-mode .donation-box,
@@ -27,7 +28,8 @@ html.halloween-mode .info-card {
 html.halloween-mode .project-card:hover,
 html.halloween-mode .team-card:hover,
 html.halloween-mode .partner-card:hover,
-html.halloween-mode .hero:hover {
+html.halloween-mode .hero:hover,
+html.halloween-mode .cards .card:hover {
   border-color: #ff9500 !important;
   box-shadow:
     0 12px 30px rgba(0, 0, 0, 0.7),
@@ -78,6 +80,29 @@ html.halloween-mode .line {
     transparent
   ) !important;
 }
+html.halloween-mode .faq-content {
+  background: rgba(30, 20, 45, 0.85) !important;
+  border-color: #ff6a00 !important;
+}
+
+html.halloween-mode .faq-item {
+  border-color: rgba(255, 106, 0, 0.4) !important;
+}
+
+html.halloween-mode .faq-question {
+  background: rgba(255, 106, 0, 0.12) !important;
+  color: #ffb36b !important;
+}
+
+html.halloween-mode .faq-question:hover {
+  background: rgba(255, 106, 0, 0.22) !important;
+}
+
+html.halloween-mode .faq-answer {
+  background: rgba(30, 20, 45, 0.95) !important;
+  color: #e0d9ec !important;
+}
+
 /* ==========================================
    CADILAR BAYRAMI TEMASI SON
 ========================================== */
@@ -95,6 +120,7 @@ html.newyear-mode body {
 html.newyear-mode .project-card,
 html.newyear-mode .team-card,
 html.newyear-mode .partner-card,
+html.newyear-mode .cards .card,
 html.newyear-mode .hero,
 html.newyear-mode .discord-presence-card,
 html.newyear-mode .donation-box,
@@ -126,7 +152,8 @@ html.newyear-mode .info-card {
 html.newyear-mode .project-card:hover,
 html.newyear-mode .team-card:hover,
 html.newyear-mode .partner-card:hover,
-html.newyear-mode .hero:hover {
+html.newyear-mode .hero:hover,
+html.newyear-mode .cards .card:hover {
   background: rgba(42, 78, 130, 0.95) !important;
 
   border-color: #ffe299 !important;
@@ -278,6 +305,29 @@ html.newyear-mode .bagis-modal-icerik {
 html.newyear-mode .bagis-modal-icerik h2,
 html.newyear-mode .bagis-kapat {
   color: #ffe39e !important;
+}
+
+html.newyear-mode .faq-content {
+  background: rgba(34, 65, 110, 0.88) !important;
+  border-color: #7dd3fc !important;
+}
+
+html.newyear-mode .faq-item {
+  border-color: rgba(125, 211, 252, 0.4) !important;
+}
+
+html.newyear-mode .faq-question {
+  background: rgba(125, 211, 252, 0.12) !important;
+  color: #ffe39e !important;
+}
+
+html.newyear-mode .faq-question:hover {
+  background: rgba(125, 211, 252, 0.22) !important;
+}
+
+html.newyear-mode .faq-answer {
+  background: rgba(22, 50, 91, 0.65) !important;
+  color: #eaf3ff !important;
 }
 
 /* ==========================================
