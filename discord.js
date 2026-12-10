@@ -1,4 +1,4 @@
-const totalMembers = 440;
+const totalMembers = 450;
 
 function updateDiscord() {
   fetch("https://discord.com/api/guilds/1409237630620663892/widget.json")
