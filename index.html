@@ -247,81 +247,189 @@
     <div class="line"></div>
 
     <div class="page-title">
-      <h1>SSS:</h1>
+      <h1>Sıkça Sorulan Sorular:</h1>
     </div>
 
     <div class="faq-content">
-      <div class="faq-section">
-        <div class="faq-item">
-          <button class="faq-question">1- KarBon Fansub nedir?</button>
-          <div class="faq-answer">
-            KarBon Fansub bir çeviri topluluğudur. <br />
-            Web sitemiz, sizlere daha kolay ve güvenilir bir hizmet sunmak
-            amacıyla oluşturulmuştur. <br />
-          </div>
-        </div>
+      <div class="faq-intro">
+        <p>Merak ettiğiniz soruların cevaplarını burada bulabilirsiniz.</p>
 
-        <div class="faq-item">
-          <button class="faq-question">
-            2- Yamalarınıza nasıl güvenebilirim?
+        <button class="faq-toggle" id="faq-toggle" aria-expanded="false">
+          <i class="bi bi-chat-square-text"></i>
+          Soruları Görüntüle
+          <i class="bi bi-chevron-down faq-toggle-icon"></i>
+        </button>
+      </div>
+
+      <div class="faq-panel" id="faq-panel" hidden>
+        <div class="faq-categories">
+          <button class="faq-category active" data-category="general">
+            <i class="bi bi-info-circle"></i>
+            Genel
+            <span>4</span>
           </button>
-          <div class="faq-answer">
-            Şunu kesin olarak bilin ki "www.karbonfansub.com" üzerinden
-            indirdiğiniz yamalarda kesinlikle virüs bulunmaz. <br />
-            Discord sunucumuza katılarak yamalarımızı daha önce kullanmış
-            kişilerle konuşabilirsiniz. Ayrıca indirdiğiniz dosyaları VirusTotal
-            üzerinden tarayabilirsiniz. <br />
-            <b>Fansubumuz anonim değildir</b> herhangi bir sahtecilik veya
-            dolandırıcılık durumunda sunucu sahibinin sosyal medya hesaplarına
-            ve kimliğine ulaşabilirsiniz.
-          </div>
-        </div>
 
-        <div class="faq-item">
-          <button class="faq-question">
-            3- Çevirilerinizde yapay zekâ kullanıyor musunuz?
+          <button class="faq-category" data-category="team">
+            <i class="bi bi-people"></i>
+            Ekibe Katılım
+            <span>5</span>
           </button>
-          <div class="faq-answer">
-            Hayır. Ekibimizde yapay zekâ, yalnızca web sitesi yapımında ve oyun
-            dosyalarının kilidini açma işlemlerinde kullanılır.
-            <br />
-            Çevirilerimizde yararlandığımız kaynaklar bir tek Tureng ve TDK'nin
-            resmî sözlüğüdür.
-          </div>
-        </div>
 
-        <div class="faq-item">
-          <button class="faq-question">4- Yamalarınız ücretli mi?</button>
-          <div class="faq-answer">
-            Hayır. Ücretli resmi olmayan yama satmak hem suçtur hem de orijinal
-            yapımcının emeğine bir hakarettir. <br />
-            Sitemizde "bağış" kısmı bulunsa bile bu bağışlar tamamen bize destek
-            olmak isteyen gönüllü arkadaşlarımız içindir. Yaptığımız bütün
-            içeriklere ücretsiz bir şekilde ulaşabilirsiniz.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">5- Ekibe nasıl katılabilirim?</button>
-          <div class="faq-answer">
-            <u style="color: #0066cc"
-              ><span style="color: royalblue">
-                <a href="bize-katilin.html">
-                  Bu yazıya tıklayarak başvuru formuna ulaşabilirsiniz!
-                </a>
-              </span></u
-            >
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            6- İngilizcem veya Türkçem iyi değil yine de katılabilir miyim?
+          <button class="faq-category" data-category="contact">
+            <i class="bi bi-envelope"></i>
+            İletişim
+            <span>1</span>
           </button>
-          <div class="faq-answer">
-            Genel olarak İngilizce projeler çevirdiğimiz için maalesef
-            İngilizcenizin iyi olması lazım, yine de çevirmen ve redaktör
-            formunda şansınızı deneyebilirsiniz.
+        </div>
+
+        <div class="faq-section">
+          <!-- GENEL SORULAR -->
+          <div
+            class="faq-category-content active"
+            data-category-content="general"
+          >
+            <h2>Genel Sorular</h2>
+
+            <div class="faq-item">
+              <button class="faq-question">1- KarBon Fansub nedir?</button>
+              <div class="faq-answer">
+                KarBon Fansub bir çeviri topluluğudur. <br />
+                Web sitemiz, sizlere daha kolay ve güvenilir bir hizmet sunmak
+                amacıyla oluşturulmuştur. <br />
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                2- Yamalarınıza nasıl güvenebilirim?
+              </button>
+              <div class="faq-answer">
+                Şunu kesin olarak bilin ki "www.karbonfansub.com" üzerinden
+                indirdiğiniz yamalarda kesinlikle virüs bulunmaz. <br />
+                Discord sunucumuza katılarak yamalarımızı daha önce kullanmış
+                kişilerle konuşabilirsiniz. Ayrıca indirdiğiniz dosyaları
+                VirusTotal üzerinden tarayabilirsiniz. <br />
+                <b>Fansubumuz anonim değildir</b> herhangi bir sahtecilik veya
+                dolandırıcılık durumunda sunucu sahibinin sosyal medya
+                hesaplarına ve kimliğine ulaşabilirsiniz.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                3- Çevirilerinizde yapay zekâ kullanıyor musunuz?
+              </button>
+              <div class="faq-answer">
+                Hayır. Ekibimizde yapay zekâ, yalnızca web sitesi yapımında ve
+                oyun dosyalarının kilidini açma işlemlerinde kullanılır.
+                <br />
+                Çevirilerimizde yararlandığımız kaynaklar bir tek Tureng ve
+                TDK'nin resmî sözlüğüdür.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">4- Yamalarınız ücretli mi?</button>
+              <div class="faq-answer">
+                Hayır. Ücretli resmi olmayan yama satmak hem suçtur hem de
+                orijinal yapımcının emeğine bir hakarettir. <br />
+                Sitemizde "bağış" kısmı bulunsa bile bu bağışlar tamamen bize
+                destek olmak isteyen gönüllü arkadaşlarımız içindir. Yaptığımız
+                bütün içeriklere ücretsiz bir şekilde ulaşabilirsiniz.
+              </div>
+            </div>
+          </div>
+
+          <!-- EKİBE KATILIM -->
+          <div class="faq-category-content" data-category-content="team">
+            <h2>Ekibe Katılım</h2>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                1- Ekibe nasıl katılabilirim?
+              </button>
+              <div class="faq-answer">
+                <u style="color: #0066cc">
+                  <span style="color: royalblue">
+                    <a href="bize-katilin.html">
+                      Bu yazıya tıklayarak başvuru formuna ulaşabilirsiniz!
+                    </a>
+                  </span>
+                </u>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                2- İngilizcem veya Türkçem iyi değil yine de katılabilir miyim?
+              </button>
+              <div class="faq-answer">
+                Genel olarak İngilizce projeler çevirdiğimiz için maalesef
+                İngilizcenizin iyi olması lazım, yine de çevirmen ve redaktör
+                formunda şansınızı deneyebilirsiniz.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                3- Ekibe hangi rollerde başvurabilirim?
+              </button>
+              <div class="faq-answer">
+                Ekibimize başlıca bize katılın sayfasından İngilizce çevirmeni
+                olarak veya redaktör(dizgici) olarak katılabilirsiniz her rolün
+                gerekliliği kendi formunda yazmaktadır. <br />
+                Eğer ekibe Yazılımcı/Seslendirmen ve teknik işler için katılmak
+                istiyorsanız discord üzerinden bize ayrıca ulaşabilirsiniz.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                4- Başvuru formunu doldurduktan sonra süreç nasıl işliyor?
+              </button>
+              <div class="faq-answer">
+                Formunuzu doldurup gönderdikten sonra sizinle genelde 1 hafta
+                içinde(yetkililerin yoğunluğuna göre süre değişir) formunuzu
+                kontrol ediyoruz ve discord dm'leriniz üzerinden iletişime
+                geçiyoruz eğer formu atmanızdan 2 haftadan uzun bir süre
+                geçtiyse muhtelemen reddedilmiş veya o anda ekip üyesine
+                ihtiyacımız olmayabilir.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                5- Aynı anda birden fazla alanda veya projede görev alabilir
+                miyim?
+              </button>
+              <div class="faq-answer">
+                Genellikle amacımız ekip üyelerinin tek bir proje odaklanması
+                ama proje zorluğu ya da ihtiyaca bağlı bazen buna izin
+                veriyoruz.
+              </div>
+            </div>
+          </div>
+
+          <!-- İLETİŞİM -->
+          <div class="faq-category-content" data-category-content="contact">
+            <h2>İletişim</h2>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                1- Ekiple doğrudan iletişime geçmek istersem hangi kanalları
+                kullanabilirim?
+              </button>
+              <div class="faq-answer">
+                E-posta adresimiz:
+                <a
+                  href="mailto:samakarbon@gmail.com"
+                  style="color: #0066cc; text-decoration: none"
+                  >samakarbon@gmail.com</a
+                >
+                üzerinden discord sunucumuz veya youtube kanalımızın
+                yorumlarından kolayca iletişime geçebilirsiniz
+              </div>
+            </div>
           </div>
         </div>
       </div>
