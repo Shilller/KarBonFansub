@@ -1,5 +1,17 @@
 let previousTheme = localStorage.getItem("theme") || "light";
 
+// Tema, sayfa çizilmeden mümkün olduğunca erken uygulanır.
+(function () {
+  const isDark = localStorage.getItem("theme") === "dark";
+
+  document.documentElement.classList.toggle("dark", isDark);
+
+  if (sessionStorage.getItem("shilller-mode") === "true") {
+    document.documentElement.classList.add("shilller-mode");
+    document.documentElement.classList.add("dark");
+  }
+})();
+
 function toggleTheme() {
   const isDark = document.documentElement.classList.toggle("dark");
 
@@ -8,19 +20,14 @@ function toggleTheme() {
   localStorage.setItem("theme", isDark ? "dark" : "light");
 }
 
-window.onload = function () {
-  const isDark = localStorage.getItem("theme") === "dark";
+document.addEventListener("DOMContentLoaded", function () {
+  const isDark = document.documentElement.classList.contains("dark");
 
-  document.documentElement.classList.toggle("dark", isDark);
   document.body.classList.toggle("dark", isDark);
 
   const toggle = document.getElementById("themeToggle");
   if (toggle) toggle.checked = isDark;
-};
-
-if (sessionStorage.getItem("shilller-mode") === "true") {
-  document.documentElement.classList.add("shilller-mode");
-}
+});
 
 function setShilllerMode(enabled) {
   if (enabled) {
@@ -50,7 +57,7 @@ function setShilllerMode(enabled) {
 /* ÖZEL GÜN TEMALARI */
 (function () {
   const now = new Date();
-  const month = now.getMonth(); // 0 = Ocak, 9 = Ekim, 11 = Aralık
+  const month = now.getMonth();
   const day = now.getDate();
 
   let activeSpecialClass = null;
@@ -73,12 +80,17 @@ function setShilllerMode(enabled) {
       console.log("Özel tema aktifken Shilller Mode açılamaz!");
     };
 
-    document
-      .querySelectorAll("#themeToggle, .theme-switch, .theme-btn")
-      .forEach((btn) => {
-        btn.style.pointerEvents = "none";
-        btn.style.opacity = "0.3";
-        if (btn.type === "checkbox") btn.checked = false;
-      });
+    document.addEventListener("DOMContentLoaded", function () {
+      document
+        .querySelectorAll("#themeToggle, .theme-switch, .theme-btn")
+        .forEach((btn) => {
+          btn.style.pointerEvents = "none";
+          btn.style.opacity = "0.3";
+
+          if (btn.type === "checkbox") {
+            btn.checked = false;
+          }
+        });
+    });
   }
 })();

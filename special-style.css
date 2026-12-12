@@ -1,6 +1,7 @@
 /* ==========================================
    CADILAR BAYRAMI TEMASI
 ========================================== */
+
 html.halloween-mode body {
   background: #0d0813 !important;
   color: #e0d9ec !important;
@@ -80,12 +81,47 @@ html.halloween-mode .line {
     transparent
   ) !important;
 }
+
+/* SSS */
 html.halloween-mode .faq-content {
   background: rgba(30, 20, 45, 0.85) !important;
+  border: 1px solid #ff6a00 !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45) !important;
+}
+
+html.halloween-mode .faq-panel {
+  color: #e0d9ec !important;
+}
+
+html.halloween-mode .faq-categories {
+  border-color: rgba(255, 106, 0, 0.35) !important;
+}
+
+html.halloween-mode .faq-category {
+  background: rgba(255, 106, 0, 0.08) !important;
+  color: #e0d9ec !important;
+  border-color: rgba(255, 106, 0, 0.25) !important;
+}
+
+html.halloween-mode .faq-category:hover,
+html.halloween-mode .faq-category.active {
+  background: rgba(255, 106, 0, 0.2) !important;
   border-color: #ff6a00 !important;
+  color: #ffb36b !important;
+}
+
+html.halloween-mode .faq-category span {
+  background: rgba(255, 106, 0, 0.2) !important;
+  color: #ffb36b !important;
+}
+
+html.halloween-mode .faq-section h2 {
+  color: #ff6a00 !important;
+  text-shadow: 0 0 8px rgba(255, 106, 0, 0.2) !important;
 }
 
 html.halloween-mode .faq-item {
+  background: rgba(30, 20, 45, 0.45) !important;
   border-color: rgba(255, 106, 0, 0.4) !important;
 }
 
@@ -98,9 +134,22 @@ html.halloween-mode .faq-question:hover {
   background: rgba(255, 106, 0, 0.22) !important;
 }
 
+html.halloween-mode .faq-question::after {
+  color: #ff6a00 !important;
+}
+
 html.halloween-mode .faq-answer {
   background: rgba(30, 20, 45, 0.95) !important;
   color: #e0d9ec !important;
+}
+
+html.halloween-mode .faq-answer a {
+  color: #ff9b45 !important;
+}
+
+html.halloween-mode .faq-answer b,
+html.halloween-mode .faq-answer strong {
+  color: #ffb36b !important;
 }
 
 /* ==========================================
@@ -126,21 +175,16 @@ html.newyear-mode .discord-presence-card,
 html.newyear-mode .donation-box,
 html.newyear-mode .info-card {
   background: rgba(34, 65, 110, 0.88) !important;
-
   border: 1px solid #7dd3fc !important;
-
   box-shadow:
     0 10px 28px rgba(5, 15, 32, 0.28),
     0 0 15px rgba(125, 211, 252, 0.14) !important;
-
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-
   animation: none !important;
   transform: none;
   color: #f4f9ff !important;
   text-decoration: none !important;
-
   transition:
     transform 0.25s ease,
     border-color 0.25s ease,
@@ -155,15 +199,11 @@ html.newyear-mode .partner-card:hover,
 html.newyear-mode .hero:hover,
 html.newyear-mode .cards .card:hover {
   background: rgba(42, 78, 130, 0.95) !important;
-
   border-color: #ffe299 !important;
-
   box-shadow:
     0 14px 34px rgba(5, 15, 32, 0.38),
     0 0 24px rgba(255, 226, 153, 0.26) !important;
-
   transform: translateY(-5px);
-
   color: #ffffff !important;
 }
 
@@ -177,9 +217,7 @@ html.newyear-mode .partner-card h3,
 html.newyear-mode .team-card h3 *,
 html.newyear-mode .project-card h3 * {
   color: #ffe39e !important;
-
   text-shadow: 0 0 8px rgba(255, 227, 158, 0.2) !important;
-
   animation: none !important;
 }
 
@@ -196,11 +234,8 @@ html.newyear-mode .project-meta {
 html.newyear-mode .btn,
 html.newyear-mode .discord-join-btn {
   background: #d92b3a !important;
-
   color: #ffffff !important;
-
   box-shadow: 0 4px 14px rgba(217, 43, 58, 0.32) !important;
-
   transition:
     transform 0.2s ease,
     background 0.2s ease,
@@ -210,9 +245,7 @@ html.newyear-mode .discord-join-btn {
 html.newyear-mode .btn:hover,
 html.newyear-mode .discord-join-btn:hover {
   background: #eb3b4a !important;
-
   box-shadow: 0 6px 20px rgba(217, 43, 58, 0.45) !important;
-
   transform: translateY(-2px);
 }
 
@@ -220,7 +253,6 @@ html.newyear-mode .discord-join-btn:hover {
 html.newyear-mode .role-icon,
 html.newyear-mode .manager-icon {
   animation: none !important;
-
   filter: drop-shadow(0 0 5px rgba(255, 227, 158, 0.55)) brightness(1.12) !important;
 }
 
@@ -234,7 +266,7 @@ html.newyear-mode .line {
   ) !important;
 }
 
-/* HAFİF KAR YAĞIŞI (SADECE YENİ YIL TEMASINDA) */
+/* HAFİF KAR YAĞIŞI */
 html.newyear-mode .top-menu,
 html.newyear-mode .bottom-menu,
 html.newyear-mode .content,
@@ -307,12 +339,46 @@ html.newyear-mode .bagis-kapat {
   color: #ffe39e !important;
 }
 
+/* SSS */
 html.newyear-mode .faq-content {
   background: rgba(34, 65, 110, 0.88) !important;
+  border: 1px solid #7dd3fc !important;
+  box-shadow: 0 10px 28px rgba(5, 15, 32, 0.28) !important;
+}
+
+html.newyear-mode .faq-panel {
+  color: #f4f9ff !important;
+}
+
+html.newyear-mode .faq-categories {
+  border-color: rgba(125, 211, 252, 0.35) !important;
+}
+
+html.newyear-mode .faq-category {
+  background: rgba(125, 211, 252, 0.08) !important;
+  color: #eaf3ff !important;
+  border-color: rgba(125, 211, 252, 0.25) !important;
+}
+
+html.newyear-mode .faq-category:hover,
+html.newyear-mode .faq-category.active {
+  background: rgba(125, 211, 252, 0.2) !important;
   border-color: #7dd3fc !important;
+  color: #ffe39e !important;
+}
+
+html.newyear-mode .faq-category span {
+  background: rgba(125, 211, 252, 0.18) !important;
+  color: #ffe39e !important;
+}
+
+html.newyear-mode .faq-section h2 {
+  color: #ffe39e !important;
+  text-shadow: 0 0 8px rgba(255, 227, 158, 0.2) !important;
 }
 
 html.newyear-mode .faq-item {
+  background: rgba(22, 50, 91, 0.3) !important;
   border-color: rgba(125, 211, 252, 0.4) !important;
 }
 
@@ -325,9 +391,22 @@ html.newyear-mode .faq-question:hover {
   background: rgba(125, 211, 252, 0.22) !important;
 }
 
+html.newyear-mode .faq-question::after {
+  color: #7dd3fc !important;
+}
+
 html.newyear-mode .faq-answer {
   background: rgba(22, 50, 91, 0.65) !important;
   color: #eaf3ff !important;
+}
+
+html.newyear-mode .faq-answer a {
+  color: #7dd3fc !important;
+}
+
+html.newyear-mode .faq-answer b,
+html.newyear-mode .faq-answer strong {
+  color: #ffe39e !important;
 }
 
 /* ==========================================

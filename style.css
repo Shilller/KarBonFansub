@@ -5,7 +5,6 @@
   --primary: #3b82f6;
 }
 
-/* FONTLAR VE GENEL TEMEL */
 @font-face {
   font-family: "ComicCustom";
   src: url("fonts/ComicSansMS.ttf") format("truetype");
@@ -191,6 +190,7 @@ body.dark .role-icon {
 .yt {
   background: red;
 }
+
 .dc {
   background: #5865f2;
 }
@@ -202,11 +202,11 @@ body.dark .role-icon {
   margin: 20px auto;
 }
 
-/* HERO SECTION */
+/* HERO */
 .hero-wrapper {
   background-color: #999;
   max-width: 1100px;
-  margin: 20px auto 30px auto;
+  margin: 20px auto 30px;
   padding: 20px;
   border-radius: 22px;
 }
@@ -219,7 +219,7 @@ body.dark .role-icon {
   justify-content: center;
   max-width: 1100px;
   padding: 30px;
-  margin: 20px auto 30px auto;
+  margin: 20px auto 30px;
   backdrop-filter: blur(2px);
   border-radius: 18px;
   text-decoration: none;
@@ -288,7 +288,7 @@ body.dark .role-icon {
   display: block;
 }
 
-/* KARTLAR & GRİDLER */
+/* KARTLAR VE GRİDLER */
 .cards {
   display: flex;
   gap: 20px;
@@ -330,7 +330,7 @@ body.dark .role-icon {
 
 .page-title {
   text-align: center;
-  margin: 40px 0 50px 0;
+  margin: 40px 0 50px;
 }
 
 .page-title h1 {
@@ -374,20 +374,14 @@ body.dark .role-icon {
     background 0.25s ease;
 }
 
-/* ==========================================
-   LEGENDARY MEMBER
-========================================== */
-
+/* LEGENDARY MEMBER */
 .legendary-card {
   background: linear-gradient(145deg, #fff4c2, #e6bd55 45%, #b8860b) !important;
-
   border: 2px solid #ffd700 !important;
-
   box-shadow:
     0 0 12px rgba(255, 193, 7, 0.35),
     0 0 25px rgba(255, 215, 0, 0.2),
     inset 0 0 15px rgba(255, 255, 255, 0.35) !important;
-
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
@@ -419,7 +413,6 @@ body.dark .role-icon {
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
 }
 
-/* Koyu tema */
 body.dark .legendary-card {
   background: linear-gradient(145deg, #725719, #b8860b 50%, #513900) !important;
 }
@@ -457,14 +450,14 @@ body.dark .legendary-card .legendary-title {
 
 .project-card h3,
 .team-card h3 {
-  margin: 10px 0 8px 0;
+  margin: 10px 0 8px;
   color: #284063;
   font-size: 24px;
 }
 
 .project-card p,
 .team-card p {
-  margin: 0 0 10px 0;
+  margin: 0 0 10px;
   color: #333;
   font-size: 18px;
   line-height: 1.4;
@@ -476,7 +469,7 @@ body.dark .legendary-card .legendary-title {
   font-size: 16px;
 }
 
-/* BOŞ / KİLİTLİ KARTLAR */
+/* BOŞ VE KİLİTLİ KARTLAR */
 .project-card.empty,
 .team-card.empty {
   position: relative;
@@ -575,7 +568,7 @@ body.dark .legendary-card .legendary-title {
     );
 }
 
-/* DISCORD STATS & PRESENCE */
+/* DISCORD */
 .discord-stats {
   margin: 30px auto;
   width: fit-content;
@@ -617,7 +610,7 @@ body.dark .legendary-card .legendary-title {
 }
 
 .discord-presence-card h3 {
-  margin: 0 0 18px 0;
+  margin: 0 0 18px;
   color: #284063;
   font-size: 26px;
 }
@@ -684,7 +677,6 @@ body.dark .legendary-card .legendary-title {
   }
 }
 
-/* DISCORD JOIN BTN */
 .discord-join-btn {
   display: flex;
   align-items: center;
@@ -732,7 +724,7 @@ body.dark .discord-join-btn:hover {
   box-shadow: 0 6px 22px rgba(88, 101, 242, 0.65);
 }
 
-/* TEMA DEGISTIRME SWITH */
+/* TEMA DEĞİŞTİRME */
 .theme-switch {
   position: relative;
   width: 60px;
@@ -789,6 +781,14 @@ input:checked + .slider {
 
 input:checked + .slider:before {
   transform: translateX(30px);
+}
+
+.theme-switch,
+.theme-switch * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 
 /* ROL İKONLARI */
@@ -909,9 +909,7 @@ input:checked + .slider:before {
   display: inline-block;
 }
 
-/* ==========================================
-   ANIMASYONLAR
-========================================== */
+/* ANİMASYONLAR */
 @keyframes managerRotate {
   from {
     transform: rotate(0deg);
@@ -930,9 +928,7 @@ input:checked + .slider:before {
   }
 }
 
-/* ==========================================
-   KART EASTEREGG / SHILLLER MODE
-========================================== */
+/* SHILLLER MODE */
 html.shilller-mode {
   --text: #f8fbff;
   --primary: #38bdf8;
@@ -1050,19 +1046,13 @@ html.shilller-mode .team-card:hover {
 html.shilller-mode .role-icon {
   display: inline-block !important;
   vertical-align: middle;
-}
-
-html.shilller-mode .role-icon {
   animation: managerRotate 8s linear infinite !important;
   transform-origin: center center;
   filter: drop-shadow(0 0 7px #e0f2fe) drop-shadow(0 0 14px #38bdf8)
     drop-shadow(0 0 26px rgba(56, 189, 248, 0.95)) !important;
 }
 
-/* ==========================================
-   MEDYA SORGULARI (RESPONSIVE)
-========================================== */
-
+/* MOBİL */
 @media (max-width: 768px) {
   body {
     overflow-x: hidden;
@@ -1203,35 +1193,94 @@ html.shilller-mode .role-icon {
   .donation-box > div {
     min-width: 700px;
   }
-}
-.theme-switch,
-.theme-switch * {
-  -webkit-user-select: none; /* Safari */
-  -moz-user-select: none; /* Firefox */
-  -ms-user-select: none; /* IE / Edge */
-  user-select: none; /* Standart */
+
+  .stats-section {
+    width: 92%;
+    padding: 8px;
+    border-radius: 18px;
+  }
+
+  .stats-inner {
+    padding: 22px 5px;
+    border-radius: 12px;
+  }
+
+  .stats-item {
+    padding: 8px 3px;
+  }
+
+  .stats-label {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  .stats-number {
+    font-size: 38px;
+  }
+
+  .stats-description {
+    font-size: 10px;
+  }
+
+  .stats-divider {
+    height: 80px;
+  }
+
+  .cards .card {
+    padding: 8px;
+  }
+
+  .cards .card h3 {
+    font-size: 17px;
+  }
+
+  .cards .card:hover {
+    transform: translateY(-2px);
+  }
+
+  .faq-content {
+    width: 92%;
+    padding: 14px;
+  }
+
+  .faq-categories {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .faq-category {
+    text-align: left;
+    padding: 13px;
+  }
+
+  .faq-category-content h2 {
+    font-size: 19px;
+  }
+
+  .faq-question {
+    padding: 14px;
+    font-size: 14px;
+  }
 }
 
+/* İSTATİSTİKLER */
 .stats-section {
   width: 80%;
   max-width: 1100px;
   margin: 30px auto;
   padding: 12px;
   border-radius: 24px;
-
   background: linear-gradient(
     145deg,
     rgba(46, 107, 79, 0.2),
     rgba(40, 64, 99, 0.12)
   );
-
   border: 1px solid rgba(46, 107, 79, 0.25);
-
   box-shadow:
     0 12px 28px rgba(0, 0, 0, 0.1),
     inset 0 1px 0 rgba(255, 255, 255, 0.65),
     inset 0 -3px 8px rgba(0, 0, 0, 0.06);
-
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease;
@@ -1251,10 +1300,8 @@ html.shilller-mode .role-icon {
   text-align: center;
   padding: 30px 20px;
   border-radius: 16px;
-
   background: var(--card);
   border: 1px solid rgba(46, 107, 79, 0.16);
-
   box-shadow:
     inset 0 2px 7px rgba(0, 0, 0, 0.07),
     inset 0 1px 0 rgba(255, 255, 255, 0.45);
@@ -1302,7 +1349,6 @@ html.shilller-mode .role-icon {
   opacity: 0.5;
 }
 
-/* DARK MODE */
 html.dark .stats-section {
   background: linear-gradient(
     145deg,
@@ -1318,7 +1364,6 @@ html.dark .stats-inner {
     inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
-/* SHILLLER MODE */
 html.shilller-mode .stats-section {
   background: linear-gradient(
     135deg,
@@ -1361,42 +1406,7 @@ html.shilller-mode .stats-divider {
   opacity: 0.9;
 }
 
-/* MOBİL */
-@media (max-width: 768px) {
-  .stats-section {
-    width: 92%;
-    padding: 8px;
-    border-radius: 18px;
-  }
-
-  .stats-inner {
-    padding: 22px 5px;
-    border-radius: 12px;
-  }
-
-  .stats-item {
-    padding: 8px 3px;
-  }
-
-  .stats-label {
-    font-size: 10px;
-    letter-spacing: 0;
-  }
-
-  .stats-number {
-    font-size: 38px;
-  }
-
-  .stats-description {
-    font-size: 10px;
-  }
-
-  .stats-divider {
-    height: 80px;
-  }
-}
-
-/* ANA SAYFA PROJE KARTLARI */
+/* ANA SAYFA KARTLARI */
 .cards .card {
   box-sizing: border-box;
   padding: 12px;
@@ -1409,37 +1419,29 @@ html.shilller-mode .stats-divider {
     box-shadow 0.2s ease;
 }
 
-/* Hafif hover */
 .cards .card:hover {
   transform: translateY(-3px);
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.09);
 }
 
-/* Görsel */
 .cards .card .box {
   border-radius: 8px;
   overflow: hidden;
   margin-bottom: 10px;
 }
 
-/* Görsel büyümesin */
-.cards .card .box img {
+.cards .card .box img,
+.cards .card:hover .box img {
   transition: none;
   transform: none;
 }
 
-.cards .card:hover .box img {
-  transform: none;
-}
-
-/* Başlık */
 .cards .card h3 {
   margin: 10px 0 6px;
   font-size: 20px;
   color: #284063;
 }
 
-/* Yayında yazısı */
 .cards .card p {
   display: block;
   margin: 0;
@@ -1452,7 +1454,6 @@ html.shilller-mode .stats-divider {
   font-weight: normal;
 }
 
-/* Dark mode */
 html.dark .cards .card {
   background: rgba(255, 255, 255, 0.04);
   border-color: rgba(255, 255, 255, 0.1);
@@ -1462,7 +1463,6 @@ html.dark .cards .card h3 {
   color: #81a9e3;
 }
 
-/* Shilller mode */
 html.shilller-mode .cards .card {
   background: rgba(15, 32, 68, 0.25);
   border-color: rgba(103, 232, 249, 0.2);
@@ -1472,126 +1472,7 @@ html.shilller-mode .cards .card h3 {
   color: #a5f3fc;
 }
 
-/* Mobil */
-@media (max-width: 768px) {
-  .cards .card {
-    padding: 8px;
-  }
-
-  .cards .card h3 {
-    font-size: 17px;
-  }
-
-  .cards .card:hover {
-    transform: translateY(-2px);
-  }
-}
-
 /* SSS */
-.faq-content {
-  max-width: 900px;
-  width: 90%;
-  margin: 30px auto;
-  padding: 20px;
-  box-sizing: border-box;
-  background: var(--card);
-  border: 1px solid rgba(46, 107, 79, 0.2);
-  border-radius: 18px;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
-  backdrop-filter: blur(6px);
-}
-
-.faq-section {
-  width: 100%;
-}
-
-.faq-item {
-  margin-bottom: 10px;
-  border: 1px solid rgba(128, 128, 128, 0.2);
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.faq-item:last-child {
-  margin-bottom: 0;
-}
-
-.faq-question {
-  width: 100%;
-  padding: 15px 20px;
-  border: none;
-  background: rgba(128, 128, 128, 0.1);
-  color: var(--text);
-  font-family: inherit;
-  font-size: 16px;
-  font-weight: bold;
-  text-align: left;
-  cursor: pointer;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  transition: background 0.2s ease;
-}
-
-.faq-question:hover {
-  background: rgba(128, 128, 128, 0.18);
-}
-
-.faq-question::after {
-  content: "+";
-  font-size: 20px;
-}
-
-.faq-item.active .faq-question::after {
-  content: "−";
-}
-
-.faq-answer {
-  display: block;
-  max-height: 0;
-  overflow: hidden;
-  padding: 0 20px;
-  line-height: 1.6;
-  background: rgba(128, 128, 128, 0.05);
-  opacity: 0;
-  transition:
-    max-height 0.3s ease,
-    padding 0.3s ease,
-    opacity 0.25s ease;
-}
-
-.faq-item.active .faq-answer {
-  max-height: 1000px;
-  padding: 15px 20px;
-  opacity: 1;
-}
-
-.faq-answer p {
-  margin: 0;
-}
-
-/* Mobil */
-@media (max-width: 768px) {
-  .faq-content {
-    width: 92%;
-    padding: 12px;
-  }
-
-  .faq-question {
-    padding: 13px 15px;
-    font-size: 15px;
-  }
-
-  .faq-answer {
-    padding: 12px 15px;
-    font-size: 14px;
-  }
-}
-
-/* ==========================================
-   YENİ SSS TASARIMI
-========================================== */
-
 .faq-content {
   max-width: 950px;
   width: 90%;
@@ -1605,6 +1486,10 @@ html.shilller-mode .cards .card h3 {
   backdrop-filter: blur(8px);
 }
 
+.faq-section {
+  width: 100%;
+}
+
 .faq-intro {
   text-align: center;
 }
@@ -1613,8 +1498,6 @@ html.shilller-mode .cards .card h3 {
   opacity: 0.75;
   margin: 0 0 18px;
 }
-
-/* Açma butonu */
 
 .faq-toggle {
   display: flex;
@@ -1647,8 +1530,6 @@ html.shilller-mode .cards .card h3 {
   transform: rotate(180deg);
 }
 
-/* Açılan panel */
-
 .faq-panel {
   margin-top: 22px;
   animation: faqAppear 0.3s ease;
@@ -1668,8 +1549,6 @@ html.shilller-mode .cards .card h3 {
     transform: translateY(0);
   }
 }
-
-/* KATEGORİLER */
 
 .faq-categories {
   display: flex;
@@ -1711,8 +1590,6 @@ html.shilller-mode .cards .card h3 {
   box-shadow: 0 4px 12px rgba(40, 64, 99, 0.2);
 }
 
-/* KATEGORİ İÇERİĞİ */
-
 .faq-category-content {
   display: none;
 }
@@ -1730,8 +1607,6 @@ html.shilller-mode .cards .card h3 {
   border-bottom: 1px solid rgba(128, 128, 128, 0.2);
 }
 
-/* SORULAR */
-
 .faq-item {
   margin-bottom: 10px;
   border: 1px solid rgba(128, 128, 128, 0.2);
@@ -1740,13 +1615,42 @@ html.shilller-mode .cards .card h3 {
   transition: border-color 0.2s ease;
 }
 
+.faq-item:last-child {
+  margin-bottom: 0;
+}
+
 .faq-item.active {
   border-color: rgba(70, 153, 239, 0.55);
 }
 
 .faq-question {
+  width: 100%;
   padding: 16px 18px;
+  border: none;
   background: rgba(128, 128, 128, 0.06);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s ease;
+}
+
+.faq-question:hover {
+  background: rgba(128, 128, 128, 0.18);
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: 20px;
+}
+
+.faq-item.active .faq-question::after {
+  content: "−";
 }
 
 .faq-item.active .faq-question {
@@ -1754,10 +1658,29 @@ html.shilller-mode .cards .card h3 {
 }
 
 .faq-answer {
+  display: block;
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  line-height: 1.6;
+  background: rgba(128, 128, 128, 0.05);
+  opacity: 0;
   font-size: 15px;
+  transition:
+    max-height 0.3s ease,
+    padding 0.3s ease,
+    opacity 0.25s ease;
 }
 
-/* DARK MODE */
+.faq-item.active .faq-answer {
+  max-height: 1000px;
+  padding: 15px 20px;
+  opacity: 1;
+}
+
+.faq-answer p {
+  margin: 0;
+}
 
 html.dark .faq-category.active {
   background: #3c6ea4;
@@ -1767,8 +1690,6 @@ html.dark .faq-category.active {
 html.dark .faq-toggle {
   background: rgba(70, 153, 239, 0.12);
 }
-
-/* SHILLLER MODE */
 
 html.shilller-mode .faq-content {
   background: rgba(15, 32, 68, 0.52);
@@ -1788,31 +1709,27 @@ html.shilller-mode .faq-category.active {
   color: white;
 }
 
-/* MOBİL */
+/* HERO DARK THEME */
+html.dark .hero-wrapper {
+  background: #202833;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
 
-@media (max-width: 768px) {
-  .faq-content {
-    width: 92%;
-    padding: 14px;
-  }
+html.dark .hero {
+  background: #1a222d;
+  border-color: rgba(129, 169, 227, 0.2);
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
 
-  .faq-categories {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 8px;
-  }
+html.dark .hero:hover {
+  background: #202b39;
+  border-color: rgba(129, 169, 227, 0.4);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
 
-  .faq-category {
-    text-align: left;
-    padding: 13px;
-  }
-
-  .faq-category-content h2 {
-    font-size: 19px;
-  }
-
-  .faq-question {
-    padding: 14px;
-    font-size: 14px;
-  }
+html.dark .hero-text h1 {
+  color: #81a9e3;
 }
