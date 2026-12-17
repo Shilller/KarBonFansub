@@ -63,11 +63,11 @@ function setShilllerMode(enabled) {
   let activeSpecialClass = null;
 
   // Cadılar Bayramı: 10 Ekim - 31 Ekim
-  if (month === 9 && day >= 10 && day <= 31) {
+  if ((month === 9 && day >= 15) || (month === 10 && day <= 15)) {
     activeSpecialClass = "halloween-mode";
   }
-  // Yeni Yıl: 28 Aralık - 3 Ocak
-  else if ((month === 11 && day >= 28) || (month === 0 && day <= 3)) {
+  // Yeni Yıl: 15 Aralık - 15 Ocak
+  else if ((month === 11 && day >= 15) || (month === 0 && day <= 15)) {
     activeSpecialClass = "newyear-mode";
   }
 
