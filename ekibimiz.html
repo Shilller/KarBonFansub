@@ -19,7 +19,7 @@
     <link rel="icon" href="icon.ico" />
     <meta charset="UTF-8" />
     <title>Ekibimiz</title>
-    <link rel="stylesheet" href="style.css?v=14" />
+    <link rel="stylesheet" href="style.css?v=15" />
     <link rel="stylesheet" href="special-style.css?v=1" />
     <link
       rel="stylesheet"
@@ -236,7 +236,7 @@
             <img src="ekip-pp/yonetim.png" class="role-icon manager-icon" />
             Yönetici/Play Tester
           </p>
-          <p>"Kader Mahkumu"-Shilller</p>
+          <p>Teto fedaisi</p>
         </div>
         <audio id="korsanMusic" src="Korsaneasteregg.mp3"></audio>
 
@@ -317,17 +317,29 @@
           <p>Pc'ye linux kurayım dedi discordu açamıyor</p>
         </div>
 
-        <div class="team-card">
-          <div class="project-image">
+        <div
+          class="team-card music-card"
+          style="
+            --glow-color1: rgba(0, 255, 4, 0.847);
+            --glow-color2: rgb(0, 0, 0);
+          "
+        >
+          <div class="project-image" onclick="playMusic('Tevfikmusic', this)">
+            <div class="glow"></div>
             <img src="ekip-pp/tevfikfikret.webp" alt="Tevfik" />
           </div>
+
           <h3>Tevfik</h3>
+
           <p class="role">
             <img src="ekip-pp/Çevirmen.png" class="role-icon" />
             Çevirmen
           </p>
+
           <p>A1 Seviye Türkçe C2 seviye İngilizce</p>
         </div>
+
+        <audio id="Tevfikmusic" src="tevfikeasteregg.mp3"></audio>
 
         <div class="team-card">
           <div class="project-image">
