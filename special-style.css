@@ -192,6 +192,12 @@ html.newyear-mode .info-card {
     background 0.25s ease !important;
 }
 
+html.newyear-mode .hero-wrapper {
+  background: rgba(34, 65, 110, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+
 /* KART HOVER */
 html.newyear-mode .project-card:hover,
 html.newyear-mode .team-card:hover,
