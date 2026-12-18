@@ -415,6 +415,40 @@ html.newyear-mode .faq-answer strong {
   color: #ffe39e !important;
 }
 
+.newyear-snowflake {
+  position: fixed;
+  top: -40px;
+  z-index: 9999;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  animation: snowflakeFall linear forwards;
+}
+
+@keyframes snowflakeFall {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.65;
+  }
+
+  50% {
+    transform: translate3d(8px, 55vh, 0) rotate(90deg);
+  }
+
+  85% {
+    opacity: 0.65;
+  }
+
+  100% {
+    transform: translate3d(-8px, 110vh, 0) rotate(180deg);
+    opacity: 0;
+  }
+}
+
 /* ==========================================
    YENİ YIL TEMASI SON
 ========================================== */

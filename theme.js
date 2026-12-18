@@ -94,3 +94,35 @@ function setShilllerMode(enabled) {
     });
   }
 })();
+
+/* Yılbaşı kar teması */
+
+// YENİ YIL GÖRSELLİ KAR TANELERİ
+
+(function () {
+  const snowImage = "images/kartanesi.webp";
+
+  function createSnowflake() {
+    if (!document.documentElement.classList.contains("newyear-mode")) return;
+
+    const snow = document.createElement("img");
+
+    snow.src = snowImage;
+    snow.className = "newyear-snowflake";
+
+    const size = Math.random() * 12 + 12;
+
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.width = size + "px";
+    snow.style.height = size + "px";
+    snow.style.animationDuration = Math.random() * 5 + 7 + "s";
+
+    document.body.appendChild(snow);
+
+    snow.addEventListener("animationend", () => snow.remove());
+  }
+
+  setInterval(() => {
+    createSnowflake();
+  }, 750);
+})();
