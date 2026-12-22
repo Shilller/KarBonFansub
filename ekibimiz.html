@@ -293,8 +293,15 @@
           <p>Tomboy lover</p>
         </div>
 
-        <div class="team-card">
-          <div class="project-image">
+        <div
+          class="team-card music-card"
+          style="
+            --glow-color1: rgba(130, 50, 7, 0.87);
+            --glow-color2: rgba(10, 129, 20, 0.87);
+          "
+        >
+          <div class="project-image" onclick="playMusic('Cdmusic', this)">
+            <div class="glow"></div>
             <img src="ekip-pp/Cd.webp" alt="Cd" />
           </div>
           <h3>Cd</h3>
@@ -304,6 +311,7 @@
           </p>
           <p>Acı macı bize işlemez bacı</p>
         </div>
+        <audio id="Cdmusic" src="CDplayer.mp3"></audio>
 
         <div class="team-card">
           <div class="project-image">
