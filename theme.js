@@ -100,7 +100,7 @@ function setShilllerMode(enabled) {
 // YENİ YIL GÖRSELLİ KAR TANELERİ
 
 (function () {
-  const snowImage = "images/kartanesi.webp";
+  const snowImage = "/images/kartanesi.webp";
 
   function createSnowflake() {
     if (!document.documentElement.classList.contains("newyear-mode")) return;
