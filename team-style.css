@@ -1,0 +1,331 @@
+/* Ekip kartı */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+}
+
+.team-card {
+  display: block;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(2px);
+  padding: 16px;
+  border-radius: 18px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  border: 2px solid rgba(46, 107, 79, 0.2);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.12);
+}
+
+.team-card h3 {
+  margin: 10px 0 8px;
+  color: #284063;
+  font-size: 24px;
+}
+
+.team-card p {
+  margin: 0 0 10px;
+  color: #333;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+/* ================= BOŞ EKİP KARTLARI ================= */
+.team-card.empty {
+  position: relative;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 2px dashed rgba(70, 70, 70, 0.35);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  opacity: 0.85;
+  pointer-events: none;
+  user-select: none;
+}
+
+.team-card.empty h3,
+.team-card.empty p {
+  color: #777;
+}
+
+/* Efsane kartı */
+.team-card.legendary-card,
+html.newyear-mode .team-card.legendary-card,
+html.halloween-mode .team-card.legendary-card,
+html.shilller-mode .team-card.legendary-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #fff6cc, #e8be52 48%, #b37e08) !important;
+  border: 2px solid #ffe047 !important;
+  animation: legendaryAura 3.6s ease-in-out infinite !important;
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease,
+    border-color 0.28s ease !important;
+}
+
+/* Kartın üzerinden çapraz geçen metalik ışık yansıması */
+.team-card.legendary-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -120%;
+  width: 75%;
+  height: 200%;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 80%
+  );
+  transform: skewX(-20deg);
+  animation: legendaryShimmer 4.5s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Sezon temalarının kart üstü ::after katmanlarını devre dışı bırak */
+.team-card.legendary-card::after,
+html.newyear-mode .team-card.legendary-card::after,
+html.halloween-mode .team-card.legendary-card::after {
+  content: none !important;
+}
+
+/* Hover: Tek parça, kesintisiz yükselme + güçlü altın aura patlaması */
+.team-card.legendary-card:hover,
+html.newyear-mode .team-card.legendary-card:hover,
+html.halloween-mode .team-card.legendary-card:hover,
+html.shilller-mode .team-card.legendary-card:hover {
+  transform: translateY(-8px) scale(1.02) !important;
+  background: linear-gradient(145deg, #fff9db, #f2c95c 48%, #c48c0a) !important;
+  border-color: #fff394 !important;
+  animation: none !important;
+  box-shadow:
+    0 14px 28px rgba(0, 0, 0, 0.3),
+    0 0 24px rgba(255, 224, 71, 0.9),
+    0 0 52px rgba(255, 174, 0, 0.65),
+    inset 0 0 18px rgba(255, 255, 255, 0.55) !important;
+}
+
+.team-card.legendary-card .project-image {
+  border: 2px solid rgba(255, 243, 176, 0.85);
+  box-shadow: 0 0 14px rgba(255, 196, 0, 0.45);
+}
+
+.team-card.legendary-card h3,
+html.newyear-mode .team-card.legendary-card h3,
+html.halloween-mode .team-card.legendary-card h3,
+html.shilller-mode .team-card.legendary-card h3 {
+  color: #633f00 !important;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.65) !important;
+}
+
+.team-card.legendary-card p,
+html.newyear-mode .team-card.legendary-card p,
+html.halloween-mode .team-card.legendary-card p,
+html.shilller-mode .team-card.legendary-card p {
+  color: #422b06 !important;
+  margin-bottom: 5px !important;
+}
+
+.team-card.legendary-card .legendary-title,
+html.newyear-mode .team-card.legendary-card .legendary-title,
+html.halloween-mode .team-card.legendary-card .legendary-title,
+html.shilller-mode .team-card.legendary-card .legendary-title {
+  display: inline-block;
+  margin-top: 2px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(99, 63, 0, 0.14);
+  border: 1px solid rgba(99, 63, 0, 0.3);
+  color: #5c3a00 !important;
+  font-weight: bold;
+  font-size: clamp(8.5px, 0.72vw, 11.5px);
+  letter-spacing: clamp(0.4px, 0.1vw, 1.5px);
+  white-space: nowrap;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.55) !important;
+}
+
+/* Dark Theme Uyumlu Koyu Altın Görünüm */
+html.dark .team-card.legendary-card,
+body.dark .team-card.legendary-card {
+  background: linear-gradient(145deg, #6e5214, #b8860b 50%, #473100) !important;
+  border-color: #ffd700 !important;
+}
+
+html.dark .team-card.legendary-card:hover,
+body.dark .team-card.legendary-card:hover {
+  background: linear-gradient(145deg, #826118, #cfa017 50%, #593e00) !important;
+  border-color: #ffe866 !important;
+}
+
+html.dark .team-card.legendary-card h3,
+body.dark .team-card.legendary-card h3,
+html.dark .team-card.legendary-card p,
+body.dark .team-card.legendary-card p,
+html.dark .team-card.legendary-card .legendary-title,
+body.dark .team-card.legendary-card .legendary-title {
+  color: #fff2b8 !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6) !important;
+}
+
+html.dark .team-card.legendary-card .legendary-title,
+body.dark .team-card.legendary-card .legendary-title {
+  background: rgba(255, 215, 0, 0.15);
+  border-color: rgba(255, 215, 0, 0.4);
+}
+
+/* Glow ve Işık Süzmesi Animasyonları */
+@keyframes legendaryAura {
+  0%,
+  100% {
+    box-shadow:
+      0 6px 18px rgba(0, 0, 0, 0.16),
+      0 0 14px rgba(255, 215, 0, 0.45),
+      0 0 28px rgba(255, 179, 0, 0.25),
+      inset 0 0 14px rgba(255, 255, 255, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 8px 22px rgba(0, 0, 0, 0.2),
+      0 0 22px rgba(255, 223, 50, 0.78),
+      0 0 44px rgba(255, 166, 0, 0.48),
+      inset 0 0 18px rgba(255, 255, 255, 0.5);
+  }
+}
+
+@keyframes legendaryShimmer {
+  0%,
+  55% {
+    left: -120%;
+  }
+  100% {
+    left: 160%;
+  }
+}
+
+/* ================= ROL İKONLARI VE ANİMASYONLAR ================= */
+.role {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.role-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.35));
+}
+
+@keyframes managerRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes scpSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Kara tema */
+body.dark .team-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body.dark .team-card h3 {
+  color: #81a9e3;
+}
+
+body.dark .team-card p {
+  color: #ddd;
+}
+
+body.dark .role-icon {
+  filter: brightness(0) invert(1) drop-shadow(0 0 4px rgba(255, 255, 255, 0.25));
+}
+
+body.dark .legendary-card {
+  background: linear-gradient(145deg, #725719, #b8860b 50%, #513900) !important;
+}
+
+body.dark .legendary-card h3,
+body.dark .legendary-card p,
+body.dark .legendary-card .legendary-title {
+  color: #fff0b0 !important;
+}
+
+/* Shilller modu */
+html.shilller-mode .team-card {
+  background: rgba(15, 32, 68, 0.52);
+  border: 1px solid rgba(103, 232, 249, 0.42);
+  box-shadow:
+    0 10px 26px rgba(2, 6, 18, 0.55),
+    0 0 18px rgba(56, 189, 248, 0.22);
+  backdrop-filter: blur(8px);
+  animation: none !important;
+  transform: none;
+}
+
+html.shilller-mode .team-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow:
+    0 14px 32px rgba(2, 6, 18, 0.62),
+    0 0 30px rgba(56, 189, 248, 0.55) !important;
+  border-color: #67e8f9 !important;
+}
+
+html.shilller-mode .role-icon {
+  display: inline-block !important;
+  vertical-align: middle;
+  animation: managerRotate 8s linear infinite !important;
+  transform-origin: center center;
+  filter: drop-shadow(0 0 7px #e0f2fe) drop-shadow(0 0 14px #38bdf8)
+    drop-shadow(0 0 26px rgba(56, 189, 248, 0.95)) !important;
+}
+
+/*  MOBİL UYUMLULUK */
+@media (max-width: 1000px) {
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .team-card h3 {
+    font-size: 21px;
+  }
+
+  .team-card p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
