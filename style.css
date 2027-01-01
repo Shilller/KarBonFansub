@@ -51,7 +51,6 @@ body.dark .discord-presence-card {
 }
 
 body.dark .project-card p,
-body.dark .team-card p,
 body.dark .project-meta,
 body.dark .partner-card p,
 body.dark .partner-card .project-meta {
@@ -59,7 +58,6 @@ body.dark .partner-card .project-meta {
 }
 
 body.dark .project-card h3,
-body.dark .team-card h3,
 body.dark .info-card h2,
 body.dark .page-title h1 {
   color: #81a9e3;
@@ -70,7 +68,6 @@ body.dark .partner-card h3 {
 }
 
 body.dark .project-card,
-body.dark .team-card,
 body.dark .partner-card,
 body.dark .donation-box,
 body.dark .info-card {
@@ -89,10 +86,6 @@ body.dark .donation-box div {
 body.dark #bagis-ac {
   color: #ffffff;
   background-color: #3c6ea4;
-}
-
-body.dark .role-icon {
-  filter: brightness(0) invert(1) drop-shadow(0 0 4px rgba(255, 255, 255, 0.25));
 }
 
 /* LOGO VE MENÜLER */
@@ -356,14 +349,7 @@ body.dark .role-icon {
   gap: 25px;
 }
 
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 25px;
-}
-
-.project-card,
-.team-card {
+.project-card {
   display: block;
   background: rgba(255, 255, 255, 0.18);
   backdrop-filter: blur(2px);
@@ -380,63 +366,9 @@ body.dark .role-icon {
     background 0.25s ease;
 }
 
-/* LEGENDARY MEMBER */
-.legendary-card {
-  background: linear-gradient(145deg, #fff4c2, #e6bd55 45%, #b8860b) !important;
-  border: 2px solid #ffd700 !important;
-  box-shadow:
-    0 0 12px rgba(255, 193, 7, 0.35),
-    0 0 25px rgba(255, 215, 0, 0.2),
-    inset 0 0 15px rgba(255, 255, 255, 0.35) !important;
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.legendary-card:hover {
-  transform: translateY(-7px);
-  box-shadow:
-    0 0 18px rgba(255, 215, 0, 0.65),
-    0 0 35px rgba(255, 193, 7, 0.4) !important;
-}
-
-.legendary-card h3 {
-  color: #704900 !important;
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
-}
-
-.legendary-card p {
-  color: #49320b !important;
-}
-
-.legendary-title {
-  display: block;
-  margin-top: 12px;
-  color: #704900 !important;
-  font-weight: bold;
-  letter-spacing: 3px;
-  font-size: 13px;
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
-}
-
-body.dark .legendary-card {
-  background: linear-gradient(145deg, #725719, #b8860b 50%, #513900) !important;
-}
-
-body.dark .legendary-card h3,
-body.dark .legendary-card p,
-body.dark .legendary-card .legendary-title {
-  color: #fff0b0 !important;
-}
-
 .project-card:hover {
   transform: translateY(-5px);
   background: rgba(255, 255, 255, 0.28);
-  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.12);
-}
-
-.team-card:hover {
-  transform: translateY(-4px);
   box-shadow: 0 14px 24px rgba(0, 0, 0, 0.12);
 }
 
@@ -454,15 +386,13 @@ body.dark .legendary-card .legendary-title {
   object-fit: cover;
 }
 
-.project-card h3,
-.team-card h3 {
+.project-card h3 {
   margin: 10px 0 8px;
   color: #284063;
   font-size: 24px;
 }
 
-.project-card p,
-.team-card p {
+.project-card p {
   margin: 0 0 10px;
   color: #333;
   font-size: 18px;
@@ -476,8 +406,7 @@ body.dark .legendary-card .legendary-title {
 }
 
 /* BOŞ VE KİLİTLİ KARTLAR */
-.project-card.empty,
-.team-card.empty {
+.project-card.empty {
   position: relative;
   background: linear-gradient(
     145deg,
@@ -529,9 +458,7 @@ body.dark .legendary-card .legendary-title {
 }
 
 .project-card.empty p,
-.project-card.empty .project-meta,
-.team-card.empty h3,
-.team-card.empty p {
+.project-card.empty .project-meta {
   color: #777;
 }
 
@@ -797,22 +724,6 @@ input:checked + .slider:before {
   user-select: none;
 }
 
-/* ROL İKONLARI */
-.role {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  font-weight: bold;
-}
-
-.role-icon {
-  width: 30px;
-  height: 30px;
-  object-fit: contain;
-  filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.35));
-}
-
 /* DİĞER SAYFA BİLEŞENLERİ */
 .reklam-alani {
   width: 728px;
@@ -915,25 +826,6 @@ input:checked + .slider:before {
   display: inline-block;
 }
 
-/* ANİMASYONLAR */
-@keyframes managerRotate {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes scpSpin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 /* SHILLLER MODE */
 html.shilller-mode {
   --text: #f8fbff;
@@ -958,7 +850,6 @@ html.shilller-mode body {
 }
 
 html.shilller-mode .project-card,
-html.shilller-mode .team-card,
 html.shilller-mode .hero,
 html.shilller-mode .donation-box,
 html.shilller-mode .discord-presence-card,
@@ -985,6 +876,48 @@ html.shilller-mode p,
 html.shilller-mode span,
 html.shilller-mode li {
   color: #edf6ff;
+}
+
+html.shilller-mode .upcoming-projects {
+  background: #14294e;
+  border-color: rgba(103, 232, 249, 0.4);
+  box-shadow:
+    0 10px 0 #08152e,
+    0 16px 28px rgba(0, 0, 0, 0.45);
+}
+
+html.shilller-mode .upcoming-table {
+  background: #0d1a38;
+  border-color: rgba(103, 232, 249, 0.3);
+  box-shadow:
+    0 4px 0 #071024,
+    0 7px 14px rgba(0, 0, 0, 0.35);
+}
+
+html.shilller-mode .upcoming-table th {
+  background: #1b3765;
+  color: #a5f3fc;
+  border-bottom-color: rgba(103, 232, 249, 0.4);
+}
+
+html.shilller-mode .upcoming-name {
+  color: #f8fbff;
+}
+
+html.shilller-mode .progress-info {
+  color: #67e8f9;
+}
+
+html.shilller-mode .progress-bar {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+html.shilller-mode .progress-fill {
+  background: linear-gradient(90deg, #1d4ed8, #38bdf8);
+}
+
+html.shilller-mode .upcoming-row:hover {
+  background: rgba(56, 189, 248, 0.12);
 }
 
 html.shilller-mode .btn {
@@ -1036,42 +969,7 @@ html.shilller-mode .discord-join-btn:hover {
   box-shadow: 0 0 26px rgba(103, 232, 249, 0.68);
 }
 
-html.shilller-mode .team-card {
-  animation: none !important;
-  transform: none;
-}
-
-html.shilller-mode .team-card:hover {
-  transform: translateY(-5px) !important;
-  box-shadow:
-    0 14px 32px rgba(2, 6, 18, 0.62),
-    0 0 30px rgba(56, 189, 248, 0.55) !important;
-  border-color: #67e8f9 !important;
-}
-
-html.shilller-mode .role-icon {
-  display: inline-block !important;
-  vertical-align: middle;
-  animation: managerRotate 8s linear infinite !important;
-  transform-origin: center center;
-  filter: drop-shadow(0 0 7px #e0f2fe) drop-shadow(0 0 14px #38bdf8)
-    drop-shadow(0 0 26px rgba(56, 189, 248, 0.95)) !important;
-}
-
 /* MOBİL */
-
-@media (max-width: 1000px) {
-  .team-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .team-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
 @media (max-width: 768px) {
   body {
     overflow-x: hidden;
@@ -1166,13 +1064,11 @@ html.shilller-mode .role-icon {
     font-size: 25px;
   }
 
-  .project-card h3,
-  .team-card h3 {
+  .project-card h3 {
     font-size: 21px;
   }
 
-  .project-card p,
-  .team-card p {
+  .project-card p {
     font-size: 16px;
   }
 
@@ -1751,4 +1647,454 @@ html.dark .hero:hover {
 
 html.dark .hero-text h1 {
   color: #81a9e3;
+}
+
+.upcoming-projects {
+  position: relative;
+  isolation: isolate;
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto 55px;
+  padding: 18px;
+  overflow-x: auto;
+
+  /* ALT PLATFORM */
+  background: #c5ced5;
+  border: 2px solid #aab9c5;
+  border-radius: 22px;
+}
+
+/* ÜST TABLO KATMANI */
+.upcoming-table {
+  position: relative;
+  width: 100%;
+  min-width: 700px;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: center;
+
+  background: #e9edf0;
+  border: 1px solid #c1ccd5;
+  border-radius: 14px;
+  overflow: hidden;
+
+  box-shadow:
+    0 4px 0 #b2bac5,
+    0 7px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* TABLO BAŞLIKLARI */
+
+.upcoming-table th {
+  padding: 18px 12px;
+  background: #d1dbe8;
+  color: var(--text);
+  font-size: 15px;
+  white-space: nowrap;
+  border-bottom: 2px solid #b5c5d8;
+}
+
+.upcoming-table th i {
+  margin-right: 4px;
+  color: var(--primary);
+}
+
+/* PROJE SATIRLARI */
+
+.upcoming-row {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+  transition: background 0.2s ease;
+}
+
+.upcoming-row:last-child {
+  border-bottom: none;
+}
+
+.upcoming-row:hover {
+  background: rgba(70, 153, 239, 0.12);
+}
+
+.upcoming-table td {
+  padding: 15px 12px;
+  vertical-align: middle;
+}
+
+/* OYUN LOGOSU */
+
+.upcoming-icon {
+  width: 85px;
+}
+
+.upcoming-icon img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+  margin: auto;
+}
+
+/* OYUN İSMİ */
+
+.upcoming-name {
+  text-align: left;
+  font-size: 19px;
+  color: var(--text);
+  min-width: 180px;
+}
+
+/* TAMAMLANMA YÜZDESİ */
+
+.upcoming-progress {
+  min-width: 180px;
+}
+
+.progress-info {
+  text-align: center;
+  font-size: 19px;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 9px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 9px;
+  background: rgba(128, 128, 128, 0.2);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #284063, #4699ef);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+/* PROJE AŞAMALARI */
+
+.stage-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* ÇEVİRİ */
+
+.stage-translation {
+  color: #2476c7;
+  background: rgba(70, 153, 239, 0.14);
+  border: 1px solid rgba(70, 153, 239, 0.3);
+}
+
+/* REDAKSİYON */
+
+.stage-redaction {
+  color: #b7791f;
+  background: rgba(245, 158, 11, 0.13);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+/* TEST */
+
+.stage-testing {
+  color: #8b5cc7;
+  background: rgba(139, 92, 199, 0.13);
+  border: 1px solid rgba(139, 92, 199, 0.3);
+}
+
+/* TAMAMLANDI */
+
+.stage-completed {
+  color: #26945b;
+  background: rgba(38, 148, 91, 0.13);
+  border: 1px solid rgba(38, 148, 91, 0.3);
+}
+
+/* REDAKTE VE ÇEVİRİ DURUMLARI */
+
+.task-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 45px;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Henüz başlanmadı */
+
+.task-status.pending {
+  color: #888;
+  background: rgba(128, 128, 128, 0.13);
+}
+
+/* Devam ediyor */
+
+.task-status.active {
+  color: #2476c7;
+  background: rgba(70, 153, 239, 0.15);
+}
+
+/* Tamamlandı */
+
+.task-status.completed {
+  color: #26945b;
+  background: rgba(38, 148, 91, 0.15);
+}
+
+/* DARK THEME */
+
+html.dark .upcoming-projects {
+  background: #202833;
+  border-color: #354354;
+  box-shadow:
+    0 10px 0 #151c25,
+    0 16px 25px rgba(0, 0, 0, 0.35);
+}
+
+html.dark .upcoming-table {
+  background: #1a222d;
+  border-color: #354354;
+  box-shadow:
+    0 4px 0 #111923,
+    0 7px 14px rgba(0, 0, 0, 0.25);
+}
+
+html.dark .upcoming-table th {
+  background: #28384b;
+  border-bottom-color: #3a506a;
+}
+
+html.dark .progress-bar {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* MOBİL */
+
+@media (max-width: 768px) {
+  .upcoming-projects {
+    width: 94%;
+    padding: 12px;
+  }
+
+  .upcoming-table th {
+    padding: 14px 10px;
+    font-size: 13px;
+  }
+
+  .upcoming-table td {
+    padding: 12px 10px;
+  }
+
+  .upcoming-icon img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .upcoming-name {
+    font-size: 16px;
+  }
+}
+
+html.dark .upcoming-projects {
+  background: #202833;
+  border-color: #35485a;
+  box-shadow:
+    0 10px 0 #101820,
+    0 16px 25px rgba(0, 0, 0, 0.4);
+}
+
+html.dark .upcoming-table {
+  background: #19232e;
+  border-color: #35485a;
+  box-shadow:
+    0 4px 0 #111a24,
+    0 7px 14px rgba(0, 0, 0, 0.3);
+}
+
+html.dark .upcoming-table th {
+  background: #26384b;
+  color: #e4edf7;
+  border-bottom-color: #3d5874;
+}
+
+html.dark .upcoming-row:hover {
+  background: rgba(70, 153, 239, 0.12);
+}
+
+html.dark .progress-bar {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+html.dark .upcoming-name {
+  color: #f1f1f1;
+}
+.upcoming-status {
+  min-width: 145px;
+}
+
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Beklemede */
+
+.status-pending {
+  color: #888;
+  background: rgba(128, 128, 128, 0.13);
+  border: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+/* Devam ediyor */
+
+.status-active {
+  color: #2476c7;
+  background: rgba(70, 153, 239, 0.14);
+  border: 1px solid rgba(70, 153, 239, 0.3);
+}
+
+/* Durduruldu */
+
+.status-stopped {
+  color: #d64b4b;
+  background: rgba(214, 75, 75, 0.13);
+  border: 1px solid rgba(214, 75, 75, 0.3);
+}
+
+/* Çıkışa hazır */
+
+.status-ready {
+  color: #26945b;
+  background: rgba(38, 148, 91, 0.13);
+  border: 1px solid rgba(38, 148, 91, 0.3);
+}
+/* GELECEK PROJELER - KOMPAKT TASARIM */
+.upcoming-projects {
+  max-width: 1050px;
+  padding: 12px;
+  margin: 25px auto 40px;
+  border-radius: 16px;
+}
+
+.upcoming-table {
+  min-width: 650px;
+}
+
+.upcoming-table th {
+  padding: 12px 8px;
+  font-size: 13px;
+}
+
+.upcoming-table td {
+  padding: 9px 8px;
+}
+
+/* Kapak */
+.upcoming-icon {
+  width: 65px;
+}
+
+.upcoming-icon img {
+  width: 48px;
+  height: 48px;
+}
+
+/* Proje adı */
+.upcoming-name {
+  font-size: 16px;
+  min-width: 150px;
+}
+
+/* İlerleme */
+.upcoming-progress {
+  min-width: 140px;
+}
+
+.progress-info {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.progress-bar {
+  height: 7px;
+}
+
+/* Aşama etiketleri */
+.stage-badge {
+  padding: 5px 9px;
+  font-size: 11px;
+  gap: 4px;
+}
+
+/* Çeviri ve redakte */
+.task-status {
+  min-width: 38px;
+  padding: 5px 8px;
+  font-size: 11px;
+}
+
+/* Genel durum */
+.upcoming-status {
+  min-width: 125px;
+}
+
+.project-status {
+  padding: 6px 9px;
+  font-size: 11px;
+  gap: 4px;
+}
+
+/* MOBİL */
+@media (max-width: 768px) {
+  .upcoming-projects {
+    width: 94%;
+    padding: 8px;
+    margin: 20px auto 30px;
+  }
+
+  .upcoming-table th {
+    padding: 10px 7px;
+    font-size: 12px;
+  }
+
+  .upcoming-table td {
+    padding: 8px 7px;
+  }
+
+  .upcoming-icon img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .upcoming-name {
+    font-size: 14px;
+  }
+
+  .progress-info {
+    font-size: 13px;
+  }
+
+  .stage-badge,
+  .task-status,
+  .project-status {
+    font-size: 10px;
+  }
 }

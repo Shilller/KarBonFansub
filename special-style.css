@@ -152,6 +152,115 @@ html.halloween-mode .faq-answer strong {
   color: #ffb36b !important;
 }
 
+html.halloween-mode .upcoming-projects {
+  background: #21152e !important;
+  border: 2px solid #6d3b55 !important;
+  box-shadow:
+    0 10px 0 #120b1b,
+    0 16px 25px rgba(0, 0, 0, 0.5) !important;
+}
+
+html.halloween-mode .upcoming-table {
+  background: #1e142d !important;
+  border: 1px solid rgba(255, 106, 0, 0.4) !important;
+  box-shadow:
+    0 4px 0 #160e21,
+    0 7px 14px rgba(0, 0, 0, 0.35) !important;
+}
+
+html.halloween-mode .upcoming-table th {
+  background: #38203f !important;
+  color: #ffb36b !important;
+  border-bottom-color: #ff6a00 !important;
+}
+
+html.halloween-mode .upcoming-table th i {
+  color: #ff6a00 !important;
+}
+
+html.halloween-mode .upcoming-name {
+  color: #e0d9ec !important;
+}
+
+html.halloween-mode .progress-info {
+  color: #ff9b45 !important;
+}
+
+html.halloween-mode .progress-bar {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+html.halloween-mode .progress-fill {
+  background: linear-gradient(90deg, #a33b00, #ff6a00) !important;
+}
+
+html.halloween-mode .upcoming-row:hover {
+  background: rgba(255, 106, 0, 0.12) !important;
+}
+
+html.halloween-mode .stage-translation {
+  color: #ffad70 !important;
+  background: rgba(255, 106, 0, 0.14) !important;
+  border-color: rgba(255, 106, 0, 0.4) !important;
+}
+
+html.halloween-mode .stage-redaction {
+  color: #ffc078 !important;
+  background: rgba(245, 158, 11, 0.13) !important;
+  border-color: rgba(245, 158, 11, 0.35) !important;
+}
+
+html.halloween-mode .stage-testing {
+  color: #d5a6ff !important;
+  background: rgba(139, 92, 199, 0.15) !important;
+  border-color: rgba(180, 130, 230, 0.4) !important;
+}
+
+html.halloween-mode .stage-completed {
+  color: #8ee0a8 !important;
+  background: rgba(38, 148, 91, 0.15) !important;
+  border-color: rgba(38, 148, 91, 0.4) !important;
+}
+
+html.halloween-mode .task-status.pending {
+  color: #c2b6ce !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.halloween-mode .task-status.active {
+  color: #ffad70 !important;
+  background: rgba(255, 106, 0, 0.15) !important;
+}
+
+html.halloween-mode .task-status.completed {
+  color: #8ee0a8 !important;
+  background: rgba(38, 148, 91, 0.15) !important;
+}
+
+html.halloween-mode .status-pending {
+  color: #c2b6ce !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+html.halloween-mode .status-active {
+  color: #ffad70 !important;
+  background: rgba(255, 106, 0, 0.15) !important;
+  border-color: rgba(255, 106, 0, 0.4) !important;
+}
+
+html.halloween-mode .status-stopped {
+  color: #ff8585 !important;
+  background: rgba(214, 75, 75, 0.15) !important;
+  border-color: rgba(214, 75, 75, 0.4) !important;
+}
+
+html.halloween-mode .status-ready {
+  color: #8ee0a8 !important;
+  background: rgba(38, 148, 91, 0.15) !important;
+  border-color: rgba(38, 148, 91, 0.4) !important;
+}
+
 /* ==========================================
    CADILAR BAYRAMI TEMASI SON
 ========================================== */
@@ -447,6 +556,115 @@ html.newyear-mode .faq-answer strong {
     transform: translate3d(-8px, 110vh, 0) rotate(180deg);
     opacity: 0;
   }
+}
+
+html.newyear-mode .upcoming-projects {
+  background: #1b3b68 !important;
+  border: 2px solid #5688b8 !important;
+  box-shadow:
+    0 10px 0 #102746,
+    0 16px 25px rgba(5, 15, 32, 0.4) !important;
+}
+
+html.newyear-mode .upcoming-table {
+  background: #22416e !important;
+  border: 1px solid rgba(125, 211, 252, 0.4) !important;
+  box-shadow:
+    0 4px 0 #193459,
+    0 7px 14px rgba(5, 15, 32, 0.3) !important;
+}
+
+html.newyear-mode .upcoming-table th {
+  background: #2c5285 !important;
+  color: #ffe39e !important;
+  border-bottom-color: #7dd3fc !important;
+}
+
+html.newyear-mode .upcoming-table th i {
+  color: #7dd3fc !important;
+}
+
+html.newyear-mode .upcoming-name {
+  color: #f4f9ff !important;
+}
+
+html.newyear-mode .progress-info {
+  color: #7dd3fc !important;
+}
+
+html.newyear-mode .progress-bar {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+html.newyear-mode .progress-fill {
+  background: linear-gradient(90deg, #7dd3fc, #ffe39e) !important;
+}
+
+html.newyear-mode .upcoming-row:hover {
+  background: rgba(125, 211, 252, 0.12) !important;
+}
+
+html.newyear-mode .stage-translation {
+  color: #9bdfff !important;
+  background: rgba(125, 211, 252, 0.14) !important;
+  border-color: rgba(125, 211, 252, 0.4) !important;
+}
+
+html.newyear-mode .stage-redaction {
+  color: #ffe39e !important;
+  background: rgba(255, 227, 158, 0.13) !important;
+  border-color: rgba(255, 227, 158, 0.35) !important;
+}
+
+html.newyear-mode .stage-testing {
+  color: #d5b8ff !important;
+  background: rgba(180, 140, 230, 0.15) !important;
+  border-color: rgba(180, 140, 230, 0.4) !important;
+}
+
+html.newyear-mode .stage-completed {
+  color: #9be7b5 !important;
+  background: rgba(80, 200, 120, 0.15) !important;
+  border-color: rgba(80, 200, 120, 0.4) !important;
+}
+
+html.newyear-mode .task-status.pending {
+  color: #c5d7ec !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.newyear-mode .task-status.active {
+  color: #9bdfff !important;
+  background: rgba(125, 211, 252, 0.15) !important;
+}
+
+html.newyear-mode .task-status.completed {
+  color: #9be7b5 !important;
+  background: rgba(80, 200, 120, 0.15) !important;
+}
+
+html.newyear-mode .status-pending {
+  color: #c5d7ec !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+html.newyear-mode .status-active {
+  color: #9bdfff !important;
+  background: rgba(125, 211, 252, 0.15) !important;
+  border-color: rgba(125, 211, 252, 0.4) !important;
+}
+
+html.newyear-mode .status-stopped {
+  color: #ffaaaa !important;
+  background: rgba(214, 75, 75, 0.15) !important;
+  border-color: rgba(214, 75, 75, 0.4) !important;
+}
+
+html.newyear-mode .status-ready {
+  color: #9be7b5 !important;
+  background: rgba(80, 200, 120, 0.15) !important;
+  border-color: rgba(80, 200, 120, 0.4) !important;
 }
 
 /* ==========================================
